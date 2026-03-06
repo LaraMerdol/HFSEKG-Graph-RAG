@@ -1,0 +1,5 @@
+HFSEKG/
+auth.py
+.env
+.env.*
+!.env.example
